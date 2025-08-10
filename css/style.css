@@ -1,0 +1,84 @@
+section h2{
+    text-align: center;
+    text-decoration: underline;
+    padding-top: 10px;
+}
+.services{
+    display: flex;
+    gap: 15px;
+}
+.service img{
+    width: 70%;
+    height: 200px;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+}
+.service{
+    width: 32%;
+    background-color: rgb(red, green, blue);
+    padding: 30px 2px;
+    border: left 10px;
+}
+.sercie h2,p,button{
+    margin-left: 20px;
+}
+.btn-primary{
+    padding: 10px 30px;
+    background-color: black;
+    color: white;
+    border:2px solid black;
+    border-radius: 10px;
+}
+.portfolio img{
+    width: 30%;
+    margin: 10px;
+    height: 300px;
+    border-radius: 10px;
+}
+.contract-lefft p{
+    font-size: 24px;
+}
+.fa-mubarak{
+    color: rgb(red, green, blue);
+}
+.mb-3{
+    margin-bottom: 20px;
+}
+.contract-lefft{
+    display: flex;
+}
+.form-control{
+    padding:10px;
+    width:80%;
+    border: 2px; solid 
+    border: radius 10px;
+}
+footer{
+    padding: 40px10px;
+    background-color: aqua;
+    color: brown;
+    display: flex;
+    margin-top: 20px;
+ .quik-llinks{
+    width: 33%;
+ }
+ .quik-links{
+    text-decoration: none;
+    color:white;
+    font-size: 24px0;
+ }
+ .social-links{
+    width: 33%;
+ }
+ .fa-social{
+    color: aqua;
+    font-size: 24px;
+ }
+ .dowload{
+    width: 33%;
+ }
+ .dowload img {
+    width: 60%;
+    height: 60px;
+ }
